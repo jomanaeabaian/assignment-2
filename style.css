@@ -1,0 +1,243 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(255, 255, 255);
+    /* width: 80%;
+    margin: 0 auto; */
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.top-header {
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 100px;
+}
+
+.info a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: rgb(75, 51, 129);
+}
+
+.bottom-header {
+    background-color: rgb(75, 51, 129);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 103px;
+}
+
+.bottom-header ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+
+.bottom-header ul a {
+    text-decoration: none;
+    color: white;
+}
+
+#about {
+    background-color: rgb(75, 51, 129);
+    color: white;
+    border: none;
+    font-size: 16px;
+}
+
+/* .container ul select option li a {
+    border: none;
+    background-color: rgb(90, 23, 90);
+    color: white;
+} */
+.logo {
+    margin-left: 20px;
+    color: white;
+    font-weight: bold;
+    text-transform: capitalize;
+    font-size: 18px;
+}
+
+.container h1 {
+    font-size: 50px;
+    font-family: serif;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+
+.wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 15px 30px;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(28, 32, 39);
+}
+
+.wrapper>div select {
+    padding: 15px 80px;
+    font-size: 15px;
+    background-color: rgb(245, 245, 245);
+}
+
+.search a button {
+    padding: 15px 35px;
+    background-color: rgb(167, 125, 63);
+    color: #fff;
+    border-radius: 4px;
+    border: none;
+    margin-top: 25.5px;
+}
+
+.images {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 50px;
+    justify-content: center;
+}
+
+.images>div {
+    height: 400px;
+    width: 300px;
+    background-color: #f3dcdc;
+    border: solid 2px #e0caca;
+    border-radius: 5px;
+    padding: 20px;
+}
+
+.images img {
+    height: 200px;
+    width: 200px;
+    padding: 20px;
+    margin-left: 30px;
+}
+
+.images .text {
+    padding: 10px;
+    text-align: center;
+
+}
+
+
+.images .text h4 {
+    padding: 10px 0;
+    font-size: 22px;
+}
+
+.images .text p {
+    padding-bottom: 10px;
+}
+
+.images .text p span {
+    font-weight: bold;
+}
+
+.images .text .buttons {
+    padding: 20px 0;
+}
+
+.images .text .buttons a {
+    background-color: rgb(167, 125, 63);
+    padding: 5px 10px;
+    border-radius: 3px;
+    border: 2px solid rgb(148, 110, 53);
+    color: #fff;
+    text-decoration: none;
+}
+
+.images .text .buttons .a1 {
+    background-color: #fff;
+    color: rgb(167, 125, 63);
+}
+
+.icons-wrapper {
+    background-color: rgb(167, 125, 63);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 15%;
+    color: #fff;
+}
+
+/* #small-size {
+    font-size: 12px;
+    color: #fff;
+} */
+
+.icons-wrapper .icons {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+
+.icons-wrapper .icons p {
+    color: #fff;
+}
+
+.icons-wrapper .icons ul {
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    margin-left: 20px;
+}
+
+.icons-wrapper .icons ul li {
+    font-size: 22px;
+    padding: 7px;
+    background-color: black;
+}
+
+.top-footer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    background-color: rgb(75, 51, 129);
+    padding: 50px 15%;
+    color: #fff;
+}
+
+.top-footer h3 {
+    margin-bottom: 20px;
+}
+
+.footer-info {
+    padding: 20px 0;
+}
+
+.div-1 span {
+    color: rgb(167, 125, 63);
+}
+
+.option {
+    background-color: rgb(75, 51, 129);
+    display: block;
+    margin-bottom: 10px;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+}
+
+.div-4 p {
+    margin-bottom: 10px;
+}
+
+.bottom-footer {
+    background-color: rgb(167, 125, 63);
+    padding: 10px;
+    text-align: center;
+    color: #fff;
+}
